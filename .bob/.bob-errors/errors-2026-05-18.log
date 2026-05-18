@@ -1,0 +1,22 @@
+
+================================================================================
+ERROR LOGGED: 2026-05-18T10:19:26.993Z
+User ID: smaruf00ruet320@gmail.com
+================================================================================
+Error Name: TypeError
+Error Message: terminated
+
+Stack Trace:
+TypeError: terminated
+    at Fetch.onAborted (node:internal/deps/undici/undici:13602:53)
+    at Fetch.emit (node:events:509:20)
+    at Fetch.terminate (node:internal/deps/undici/undici:12732:14)
+    at Object.onError (node:internal/deps/undici/undici:13728:38)
+    at Request.onError (node:internal/deps/undici/undici:3073:31)
+    at Object.errorRequest (node:internal/deps/undici/undici:1932:17)
+    at TLSSocket.onHttpSocketClose (node:internal/deps/undici/undici:7726:14)
+    at TLSSocket.emit (node:events:521:24)
+    at node:net:350:12
+    at TCP.done (node:internal/tls/wrap:673:7)
+================================================================================
+
